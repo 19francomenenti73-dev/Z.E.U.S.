@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T13:21:02Z",
+  "generated_at": "2026-12-03T13:41:02Z",
   "provider": "EUMETSAT EUMETView",
   "service": "WMS",
   "endpoint": "https://view.eumetsat.int/geoserver/wms",
@@ -82,7 +82,7 @@
         "default": "2026-12-03T12:10:00Z"
       },
       "latest_advertised_time": "2026-12-03T12:10:00Z",
-      "age_minutes": 71.0,
+      "age_minutes": 91.0,
       "freshness_verified": false,
       "observation_time_verified": false,
       "getmap_at_advertised_time": {
@@ -94,7 +94,7 @@
         "error_type": null,
         "error_message": null,
         "content_type": "image/png",
-        "http_date": "2026-12-03T13:21:09Z",
+        "http_date": "2026-12-03T13:41:16Z",
         "last_modified": "2026-12-03T13:12:30Z",
         "cache_control": "max-age=604800",
         "etag": null,
@@ -113,7 +113,7 @@
         "default": "2026-12-03T12:10:00Z"
       },
       "latest_advertised_time": "2026-12-03T12:10:00Z",
-      "age_minutes": 71.0,
+      "age_minutes": 91.0,
       "freshness_verified": false,
       "observation_time_verified": false,
       "getmap_at_advertised_time": {
@@ -125,7 +125,7 @@
         "error_type": null,
         "error_message": null,
         "content_type": "image/png",
-        "http_date": "2026-12-03T13:21:16Z",
+        "http_date": "2026-12-03T13:41:18Z",
         "last_modified": null,
         "cache_control": "max-age=604800, must-revalidate",
         "etag": null,
@@ -142,7 +142,7 @@
   "diagnostics": {
     "http_status": 200,
     "content_type": "application/vnd.ogc.wms_xml",
-    "http_date": "2026-12-03T13:21:03Z",
+    "http_date": "2026-12-03T13:41:13Z",
     "last_modified": null,
     "cache_control": "public, max-age=120",
     "etag": null,
@@ -159,7 +159,7 @@
       "default": "2026-12-03T12:15:00Z"
     },
     "latest_advertised_time": "2026-12-03T12:15:00Z",
-    "age_minutes": 66.0,
+    "age_minutes": 86.0,
     "freshness_verified": false,
     "safe_for_nowcasting": false,
     "getmap": {
@@ -174,7 +174,7 @@
       "pixel_content_verified": false,
       "error_type": null,
       "error_message": null,
-      "http_date": "2026-12-03T13:21:06Z",
+      "http_date": "2026-12-03T13:41:14Z",
       "last_modified": "2026-12-03T12:41:26Z",
       "cache_control": "max-age=604800",
       "etag": null
@@ -192,8 +192,8 @@
       "pixel_content_verified": false,
       "error_type": null,
       "error_message": null,
-      "http_date": "2026-12-03T13:21:07Z",
-      "last_modified": "2026-12-03T13:05:36Z",
+      "http_date": "2026-12-03T13:41:15Z",
+      "last_modified": "2026-12-03T13:36:18Z",
       "cache_control": "max-age=604800",
       "etag": null
     }
