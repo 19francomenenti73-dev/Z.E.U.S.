@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T12:21:03Z",
+  "generated_at": "2026-12-10T12:41:05Z",
   "provider": "EUMETSAT EUMETView",
   "service": "WMS",
   "endpoint": "https://view.eumetsat.int/geoserver/wms",
@@ -78,10 +78,10 @@
       "time_dimension_present": true,
       "time_dimension": {
         "tag": "Extent",
-        "value": "2024-09-23T00:00:00.000Z/2026-12-10T11:50:00.000Z/PT10M",
-        "default": "2026-12-10T11:50:00Z"
+        "value": "2024-09-23T00:00:00.000Z/2026-12-10T12:10:00.000Z/PT10M",
+        "default": "2026-12-10T12:10:00Z"
       },
-      "latest_advertised_time": "2026-12-10T11:50:00Z",
+      "latest_advertised_time": "2026-12-10T12:10:00Z",
       "age_minutes": 31.1,
       "freshness_verified": false,
       "observation_time_verified": false,
@@ -94,11 +94,11 @@
         "error_type": null,
         "error_message": null,
         "content_type": "image/png",
-        "http_date": "2026-12-10T12:21:22Z",
-        "last_modified": "2026-12-10T12:16:55Z",
+        "http_date": "2026-12-10T12:41:10Z",
+        "last_modified": "2026-12-10T12:39:35Z",
         "cache_control": "max-age=604800",
         "etag": null,
-        "response_bytes": 155697,
+        "response_bytes": 155447,
         "image_width": 256,
         "image_height": 256
       }
@@ -109,10 +109,10 @@
       "time_dimension_present": true,
       "time_dimension": {
         "tag": "Extent",
-        "value": "2024-09-23T00:00:00.000Z/2026-12-10T12:00:00.000Z/PT10M",
-        "default": "2026-12-10T12:00:00Z"
+        "value": "2024-09-23T00:00:00.000Z/2026-12-10T12:20:00.000Z/PT10M",
+        "default": "2026-12-10T12:20:00Z"
       },
-      "latest_advertised_time": "2026-12-10T12:00:00Z",
+      "latest_advertised_time": "2026-12-10T12:20:00Z",
       "age_minutes": 21.1,
       "freshness_verified": false,
       "observation_time_verified": false,
@@ -125,11 +125,11 @@
         "error_type": null,
         "error_message": null,
         "content_type": "image/png",
-        "http_date": "2026-12-10T12:21:24Z",
+        "http_date": "2026-12-10T12:41:12Z",
         "last_modified": null,
         "cache_control": "max-age=604800, must-revalidate",
         "etag": null,
-        "response_bytes": 27648,
+        "response_bytes": 37219,
         "image_width": 256,
         "image_height": 256
       }
@@ -142,7 +142,7 @@
   "diagnostics": {
     "http_status": 200,
     "content_type": "application/vnd.ogc.wms_xml",
-    "http_date": "2026-12-10T12:21:05Z",
+    "http_date": "2026-12-10T12:41:05Z",
     "last_modified": null,
     "cache_control": "public, max-age=120",
     "etag": null,
@@ -155,10 +155,10 @@
     "time_dimension_present": true,
     "time_dimension": {
       "tag": "Extent",
-      "value": "2025-05-30T15:00:00.000Z/2026-12-10T12:05:00.000Z/PT5M",
-      "default": "2026-12-10T12:05:00Z"
+      "value": "2025-05-30T15:00:00.000Z/2026-12-10T12:25:00.000Z/PT5M",
+      "default": "2026-12-10T12:25:00Z"
     },
-    "latest_advertised_time": "2026-12-10T12:05:00Z",
+    "latest_advertised_time": "2026-12-10T12:25:00Z",
     "age_minutes": 16.1,
     "freshness_verified": false,
     "safe_for_nowcasting": false,
@@ -174,7 +174,7 @@
       "pixel_content_verified": false,
       "error_type": null,
       "error_message": null,
-      "http_date": "2026-12-10T12:21:19Z",
+      "http_date": "2026-12-10T12:41:07Z",
       "last_modified": "2026-12-10T11:01:44Z",
       "cache_control": "max-age=604800",
       "etag": null
@@ -184,7 +184,7 @@
       "attempted": true,
       "http_status": 200,
       "content_type": "image/png",
-      "response_bytes": 5181,
+      "response_bytes": 5432,
       "image_signature_valid": true,
       "image_width": 256,
       "image_height": 256,
@@ -192,8 +192,8 @@
       "pixel_content_verified": false,
       "error_type": null,
       "error_message": null,
-      "http_date": "2026-12-10T12:21:21Z",
-      "last_modified": "2026-12-10T12:21:21Z",
+      "http_date": "2026-12-10T12:41:09Z",
+      "last_modified": "2026-12-10T12:36:41Z",
       "cache_control": "max-age=604800",
       "etag": null
     }
